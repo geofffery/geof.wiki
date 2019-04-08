@@ -5,6 +5,9 @@
 ## Goals for this scrum
 * Complete First User Story
    * As a teenager I want a clean, simple website so it is easy to navigate
+* Design basic outline and elements of the website 
+
+##Completed Tasks
 * 
 
 ## Assignments
