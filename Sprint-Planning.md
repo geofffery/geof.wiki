@@ -13,3 +13,8 @@
 * Assess time-span
 * Discuss and make user stories
 * Begin layout for the website
+
+## Timeline
+* Days Left - 22
+* Scrums Left - 6
+* Presentation Date - April 26 2019
