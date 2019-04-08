@@ -17,6 +17,6 @@ David - Begin Website Html & Design <br>
 Ethan - Wiki & Design
 
 ## Timeline
-Days left - 18
-Scrums left - 5
-Presentation due - April 26 2019
+* Days Left - 18
+* Scrums Left - 5
+* Presentation Date - April 26 2019
