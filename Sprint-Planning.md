@@ -1,4 +1,4 @@
-# Welcome to the g3off WiKi!!!! 👍 
+# Sprint Planning - April 4, 2019
 
 ## Our Crew
 * Ethan Patterson - Owner/Scrum Master
