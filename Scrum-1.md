@@ -7,12 +7,14 @@
    * As a teenager I want a clean, simple website so it is easy to navigate
 * Design basic outline and elements of the website 
 
-##Completed Tasks
-* 
+## Completed Tasks
+* Logo Designed
+* Images can be uploaded to website 
+
 
 ## Assignments
-David - Begin Website Design <br>
-Ethan - Wiki
+David - Begin Website Html & Design <br>
+Ethan - Wiki & Design
 
 ## Timeline
 Days left - 18
