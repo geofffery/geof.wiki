@@ -1,8 +1,8 @@
-# Scrum 1
+# Scrum 1 - April 8, 2019
 ## Standup Meeting 
 <img src="https://i.postimg.cc/gkM1GDYr/IMG-0886.jpg">
 
-## Goals for this scrum
+## Goals
 * Complete First User Story
    * As a teenager I want a clean, simple website so it is easy to navigate
 * Design basic outline and elements of the website 
@@ -19,4 +19,4 @@ Ethan - Wiki & Design
 ## Timeline
 * Days Left - 18
 * Scrums Left - 5
-* Presentation Date - April 26 2019
+* Presentation Date - April 26, 2019
