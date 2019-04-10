@@ -17,6 +17,8 @@ Ethan - Wiki & Design
 ## Completed Tasks
 * Secondary Logo Designed
 * Aesthetic Elements Added 
+  * Profile Pictures
+  * Buttons
 
 
 ## Timeline
