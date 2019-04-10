@@ -1,4 +1,4 @@
-# Scrum 2
+# Scrum 2 - April 10, 2019
 
 ## Goals
 * Complete Second User Story
