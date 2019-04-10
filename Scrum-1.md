@@ -4,7 +4,7 @@
 
 ## Goals
 * Complete First User Story
-   * As a teenager I want a clean, simple website so it is easy to navigate
+   * As a gamer I want to share epic gaming clips and photos with my friends so I can boost my self-esteem
 * Design basic outline and elements of the website 
 
 
