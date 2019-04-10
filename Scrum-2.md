@@ -1,5 +1,8 @@
 # Scrum 2 - April 10, 2019
 
+## Standup Meeting
+<img src='https://i.postimg.cc/sfZpWcWQ/IMG-0893.jpg'>
+
 ## Goals
 * Complete Second User Story
    * As a teenager I want a clean, simple website so it is easy to navigate
