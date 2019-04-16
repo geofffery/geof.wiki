@@ -1,5 +1,7 @@
 # Scrum 4 - April 16, 2019
 
+## Standup Meeting
+<img src = 'https://i.postimg.cc/Hx5xNptM/IMG-0907.jpg'>
 ## Goals
 * Complete third user story
    * As a gamer I want gaming themed buttons and elements of the website so that it feels like a gaming experience
