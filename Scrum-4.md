@@ -19,7 +19,7 @@ Ethan - Wiki, Presentation, & Design
 * Presentation work started
 * Aesthetic Elements Added 
   * Tab Logo
-  * Buttons
+  * Refined Web Design
 
 
 ## Timeline
