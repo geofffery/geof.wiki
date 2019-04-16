@@ -7,7 +7,7 @@ Welcome to the g3of wiki!
 ## Page Links
 
 * Sprint Planning
-* Scrum 1
+* [Scrum 1](https://github.com/geofffery/g3off/wiki/Scrum-1)
 * Scrum 2
 * Scrum 3
 * Scrum 4
