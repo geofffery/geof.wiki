@@ -18,7 +18,7 @@ Ethan - Wiki, Presentation, & Design
 ## Completed Tasks
 * Presentation work started
 * Aesthetic Elements Added 
-  * Profile Pictures
+  * Tab Logo
   * Buttons
 
 
