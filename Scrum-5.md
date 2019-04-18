@@ -8,6 +8,7 @@
  * Improve visual aesthetics of website and overall design/layout
  * Improve dropdown menu
  * Improve Wiki for presentation
+ * Add drop down menu for games the user is interested in 
 
 ## Assignments
 David - Website Coding <br>
@@ -18,6 +19,7 @@ Ethan - Wiki
  * Blocking Issues added to wiki
  * Plan changes and justification added to wiki
  * Overall website design improved
+ * New drop down menu added
 
 ## Timeline
  * Days Left - 8
