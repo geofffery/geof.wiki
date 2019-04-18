@@ -10,5 +10,7 @@
  * Improve Wiki for presentation
 
 ## Assignments
-David - Website Coding
+David - Website Coding <br>
 Ethan - Wiki
+
+## Goals Completed
