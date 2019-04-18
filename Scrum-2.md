@@ -22,6 +22,8 @@ Ethan - Wiki & Design
   * Profile Pictures
   * Buttons
 
+## Website Progress
+<img src = 'https://i.postimg.cc/sfpsxSpd/Screen-Shot-2019-04-18-at-11-43-41-AM.png'>
 
 ## Timeline
 * Days Left - 16
