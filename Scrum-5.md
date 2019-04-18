@@ -3,4 +3,10 @@
 ## Standup Meeting
 
 
+## Goals
+ * Allow users to upload videos
+ * Improve visual aesthetics of website and overall design/layout
+ * Improve dropdown menu
+ * Improve Wiki for presentation
+
 ## 
