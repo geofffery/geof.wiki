@@ -6,9 +6,8 @@
 
 ## [User Stories]
 
-Img here
+Img Here
 
-<img src="https://i.postimg.cc/V6cjx3pM/Screen-Shot-2019-04-08-at-11-26-43-AM.png"> <br>
 ## Burndown Chart
 <img src="https://i.postimg.cc/T1tgWhwq/Screen-Shot-2019-04-08-at-11-36-13-AM.png"> <br>
 ## Goals
