@@ -9,4 +9,6 @@
  * Improve dropdown menu
  * Improve Wiki for presentation
 
-## 
+## Assignments
+David - Website Coding
+Ethan - Wiki
