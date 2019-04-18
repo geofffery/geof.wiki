@@ -20,4 +20,8 @@ Ethan - Wiki
  * Overall website design improved
 
 ## Timeline
+ * Days Left - 8
+ * Scrums Left - 1
+ * Presentation Date - April 26, 2019
+
 
