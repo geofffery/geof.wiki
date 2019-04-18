@@ -14,3 +14,10 @@ David - Website Coding <br>
 Ethan - Wiki
 
 ## Goals Completed
+ * Videos can be uploaded
+ * Blocking Issues added to wiki
+ * Plan changes and justification added to wiki
+ * Overall website design improved
+
+## Timeline
+
