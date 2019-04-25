@@ -11,5 +11,5 @@ Welcome to the g3of wiki!
 * [Scrum 2](https://github.com/geofffery/g3off/wiki/Scrum-2)
 * [Scrum 3](https://github.com/geofffery/g3off/wiki/Scrum-3)
 * [Scrum 4](https://github.com/geofffery/g3off/wiki/Scrum-4)
-* Scrum 5
-* Scrum 6
+* [Scrum 5](https://github.com/geofffery/g3off/wiki/Scrum-5)
+* [Scrum 6](https://github.com/geofffery/g3off/wiki/Scrum-6)
