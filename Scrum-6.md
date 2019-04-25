@@ -1,0 +1,1 @@
+Both members away at Norval.
