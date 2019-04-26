@@ -1,4 +1,4 @@
-Welcome to the g3of wiki!
+Welcome to the geof wiki!
 
 ## Our Members
 * Ethan
