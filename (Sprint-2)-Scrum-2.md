@@ -29,6 +29,7 @@ So that the website is organized
 
 ## Blocking Issues
 * Modals interfering with each other
+* Modal not closing
 
 ## Summary
-Today David worked on creating modals where you can click on a user's profile in order to follow them. I worked on updating the wiki and figuring out how to make live chat work. There was a blocking issue with modals from the topics menu and the profile modal interfering with each other.
+Today David worked on creating modals where you can click on a user's profile in order to follow them. I worked on updating the wiki and figuring out how to make live chat work. There was a blocking issue with modals from the topics menu and the profile modal interfering with each other and the profile modal not closing.
