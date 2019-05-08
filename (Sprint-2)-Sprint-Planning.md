@@ -21,4 +21,5 @@ I want a live chat
 So I can talk to my friends privately
 
 As a social media user
-I want 
+I want a modal for the upload menu
+So that the website is organized
