@@ -3,6 +3,7 @@
 ## Tasks
 * Live chat
 * Wiki
+* Creating modal for profiles for following
 
 ## Remaining User Stories
 
@@ -25,3 +26,6 @@ So I can talk to my friends privately
 As a social media user
 I want a modal for the upload menu
 So that the website is organized
+
+## Blocking Issues
+* Modals interfering with eachother
