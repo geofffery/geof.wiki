@@ -1,5 +1,6 @@
 ## Stand up Meeting
 <img src = 'https://i.postimg.cc/bwDpX1DS/IMG-0932.jpg'>
+
 ## Tasks
 * Live chat
 * Wiki
