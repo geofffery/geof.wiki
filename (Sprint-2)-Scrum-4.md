@@ -12,6 +12,8 @@
 ## Completed Tasks
 * Upload modal completed
 
+## Remaining User Stories
+
 As an epic gamer
 I want to be able to change my username
 So my name can match my gamertag
