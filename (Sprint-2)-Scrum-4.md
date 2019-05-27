@@ -1,8 +1,13 @@
 ## Standup Meeting
+<img src = 'https://i.postimg.cc/R01r9dMh/IMG-0945.jpg'>
 
 ## Tasks
-* creating changeable usernames
-* chat system
+* Creating changeable usernames
+* Wiki
 * upload modal
 
+## Blocking Issues
+* Given up on chat system
+
 ## Completed Tasks
+*
