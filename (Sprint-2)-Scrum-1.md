@@ -1,5 +1,5 @@
 ## Stand up Meeting
-<imgsrc= 'https://i.postimg.cc/sf42KP7V/IMG-0941.jpg'>
+<img src= 'https://i.postimg.cc/sf42KP7V/IMG-0941.jpg'>
 
 
 ## Goals
