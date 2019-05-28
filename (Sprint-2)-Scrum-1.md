@@ -14,6 +14,9 @@ So I can talk to my friends privately
 * Wiki Updated
 * Timeline evaluated
 
+## Blocking Issues
+* Live chat code not connecting to firebase
+
 ## Burn Down Chart
 
 <img src = 'https://i.postimg.cc/qqtBCSGB/Ideal-User-Stories-Remaining-and-Actual-User-Stories-Remaining.png'>
@@ -29,5 +32,3 @@ As an epic gamer I want a live chat So I can talk to my friends privately
 
 As a social media user I want a modal for the upload menu So that the website is organized
 
-## Blocking Issues
-* Live chat code not connecting to firebase
