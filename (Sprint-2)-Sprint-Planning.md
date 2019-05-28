@@ -9,8 +9,8 @@ I want to be able to change my username
 So my name can match my gamertag
 
 As a social media user
-I want be able to like geofs 
-So I can flex when my geofs get lots of likes
+I want be able to change my bio
+So I can tell people something about me
 
 As a social media user 
 I want to be able to follow other users
