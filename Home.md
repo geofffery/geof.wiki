@@ -6,4 +6,4 @@ Welcome to the geof wiki!
 
 ## Our Website
 
-[geof](geofffery.github.io/geof/)
+[geof - Gamers Unite](https://geofffery.github.io/geof/)
