@@ -12,6 +12,9 @@
 ## Completed Tasks
 * Upload modal completed
 
+## Summary
+Today we decided to give up on the live chat feature because we could not get it to work properly. However, we completed the new upload modal which makes the website look cleaner and more organized. We have also begun working on being able to change your gamer tag, which is an essential feature for any gaming related product.
+
 ## Remaining User Stories
 
 As an epic gamer
