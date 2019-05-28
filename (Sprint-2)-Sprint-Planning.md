@@ -2,6 +2,9 @@
 * David - Coder & Product Owner
 * Ethan - Coder & Scrum Master
 
+## Burn down Chart
+
+<img src = 'https://i.postimg.cc/4xW0rygM/Ideal-User-Stories-Remaining.png'>
 
 ## User Stories
 As an epic gamer
