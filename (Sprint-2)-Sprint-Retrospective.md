@@ -1,0 +1,5 @@
+## Summary
+Overall, we worked together to complete a minimum viable product that improved on the original design from the first sprint. We used our time effectively to work as a team and work through any blocking issues we faced.
+
+## Blocking Issues
+The biggest blocking issue we faced was the live chat feature which we wanted to add to our website but we could not. Neither of us could figure out how to implement this feature and we now realize that this was a difficult feature to choose as one of our user stories. Another blocking issue we faced was missing two scrums out of the six possible. This happened in our last sprint and we were hoping we could improve this, but unfortunately our schedules did not permit us to. We had some other small blocking issues when trying to implement other features like new modals but they were quickly corrected.
