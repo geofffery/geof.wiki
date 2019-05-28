@@ -17,6 +17,10 @@
 ## Summary
 Today we decided to give up on the live chat feature because we could not get it to work properly. However, we completed the new upload modal which makes the website look cleaner and more organized. We have also begun working on being able to change your gamer tag, which is an essential feature for any gaming related product. Our website also allows for a bio change now. With these tasks completed, we have two user stories with two scrums remaining.
 
+## Burn Down Chart
+
+<img src = 'https://i.postimg.cc/vBwfH77N/Ideal-User-Stories-Remaining-and-Actual-User-Stories-Remaining.png'>
+
 ## Remaining User Stories
 
 As an epic gamer
