@@ -14,6 +14,10 @@ So I can talk to my friends privately
 * Wiki Updated
 * Timeline evaluated
 
+## Burn Down Chart
+
+<img src = 'https://i.postimg.cc/qqtBCSGB/Ideal-User-Stories-Remaining-and-Actual-User-Stories-Remaining.png'>
+
 ## Remaining User Stories
 As an epic gamer I want to be able to change my username So my name can match my gamertag
 
